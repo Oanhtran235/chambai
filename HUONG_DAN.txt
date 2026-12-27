@@ -1,0 +1,61 @@
+CÀI APP CHẤM PHIẾU TRẮC NGHIỆM LÊN ĐIỆN THOẠI
+
+A. Đưa app lên mạng (làm 1 lần, trên máy tính)
+Camera của điện thoại chỉ mở được với trang có địa chỉ https, nên không gửi tệp qua Zalo rồi mở được.
+1. Vào github.com, đăng nhập, bấm dấu + góc trên bên phải > New repository. Đặt tên cham-trac-nghiem, chọn Public, bấm Create repository.
+2. Bấm "uploading an existing file", kéo TẤT CẢ tệp đã giải nén trong thư mục này vào, bấm Commit changes.
+3. Vào Settings > Pages. Mục Source để Deploy from a branch, Branch chọn main, thư mục / (root), bấm Save.
+4. Đợi vài phút, địa chỉ app hiện ở đầu trang đó, dạng https://ten-cua-ban.github.io/cham-trac-nghiem/
+Trên mạng chỉ có phần mềm và phiếu trắng. KHÔNG tải danh sách học sinh, đáp án hay bảng điểm lên kho này.
+
+B. Cài lên điện thoại
+- Android: mở địa chỉ trên bằng Chrome > nút ba chấm > Thêm vào màn hình chính (hoặc Cài đặt ứng dụng).
+- iPhone: mở bằng Safari > nút Chia sẻ > Thêm vào MH chính.
+Mở app từ biểu tượng, lần đầu bấm Quét phiếu thì chọn Cho phép dùng camera. Sau đó dùng được cả khi mất mạng.
+Trên iPhone, dữ liệu trong Safari và trong biểu tượng ngoài màn hình là hai nơi riêng: luôn mở từ biểu tượng.
+
+C. Chấm phần trắc nghiệm
+1. In phiếu, chọn một loại:
+   - Phieu_A5.pdf: 2 phiếu trên 1 tờ A4, đủ ba phần. Phieu_A4.pdf: đủ ba phần, 40 câu Phần I.
+   - Phieu_A5_50cau.pdf: 50 câu chọn đáp án, 2 phiếu trên 1 tờ A4. Phieu_A4_120cau.pdf: 120 câu chọn đáp án.
+   - Phieu_do_co_tu_luan.pdf: phiếu đỏ, in 2 mặt, tỉ lệ 100%.
+   Phiếu đỏ photo đen trắng vẫn đọc được. Học sinh tô bằng bút chì đen, không tô bút đỏ.
+2. Tạo đề kiểm tra mới, chọn môn để lấy cấu trúc điểm, kiểm tra loại phiếu (app tự chọn theo số câu), ghi điểm phần tự luận nếu có.
+3. Nhập đáp án trắc nghiệm: từ Excel, gõ tay, tự tô một phiếu rồi Quét phiếu đáp án, hoặc Nhập từ mã QR.
+   Chia đáp án cho người chấm cùng: thẻ Đáp án > Tạo mã QR đáp án. Máy kia bấm Nhận đề từ đồng nghiệp ở trang đầu rồi quét, hoặc chọn ảnh QR nhận qua Zalo. Mã QR chứa đáp án nên không để học sinh thấy trước khi thi xong.
+4. Thẻ Lớp: nhập danh sách từ Excel gồm SBD, Họ và tên, Lớp, Phòng thi. Chưa có phòng thì bấm Chia phòng thi.
+   Lớp dùng nhiều lần: ở trang đầu bấm Thêm lớp từ Excel (một tệp nhiều lớp thì app tự tách), sau đó mỗi bài kiểm tra chỉ cần Chọn lớp đã lưu.
+5. Quét phiếu: đặt phiếu nằm phẳng, cả 4 ô vuông đen ở góc trong khung. Một tiếng bíp là xong. Hai tiếng trầm là có chỗ cần xem lại.
+   Vòng xanh là đúng, đỏ là sai, cam là cần xem lại, hiện ngay trên hình camera.
+   Nút Tốc độ ở góc hình: Nhanh (liên tục), Vừa (nghỉ 1 giây), Chậm (đọc kĩ hơn, nghỉ 2,5 giây), Chạm để chấm (chạm vào hình mới sang phiếu sau).
+   Dùng webcam hoặc cầm điện thoại ngang thì đặt tờ phiếu nằm ngang cho đầy khung.
+   Không nhận được thì bấm Ảnh để chụp bằng camera của máy. Máy có nhiều ống kính thì bấm Đổi ống kính.
+6. Xem lại các bài có nhãn vàng. Đang mở một bài thì vuốt ngang hoặc bấm ‹ › để sang bài khác.
+   Phạm quy là câu tô nhiều hơn một ô: app không cho điểm và chờ bạn xem lại.
+7. Trả bài: thẻ Bài chấm > Gửi nhiều ảnh bài. Ảnh có tên và điểm, chỉ gửi riêng cho từng em hoặc phụ huynh.
+8. Thẻ Thống kê cho biết từng câu có bao nhiêu em chọn A, B, C, D, theo từng mã đề.
+9. Dùng lại đề: Sửa đề > Nhân bản, đổi tên hoặc loại phiếu.
+
+D. Chấm phần tự luận
+1. Lấy khoá API ở aistudio.google.com (Get API key). Trong app, trang đầu, mục Dữ liệu, bấm Máy chấm tự luận và dán khoá.
+2. Thẻ Đáp án > Chụp đáp án tự luận. Máy tách thành từng ý kèm điểm. SOÁT LẠI từng ý, sửa chỗ sai, rồi bấm Đã soát. Đáp án sai thì cả lớp bị chấm sai.
+3. Khi quét, phiếu vừa kêu bíp thì lật sang trang tự luận và bấm Chụp tự luận. Nhìn tên hoặc SBD trên nút xác nhận để chắc là đúng em, vì trang tự luận không có SBD.
+4. Bấm Máy chấm để chấm cả loạt. Nếu trên ảnh có tên học sinh thì kéo thanh che trước khi gửi.
+5. Bấm Xem và chốt: xem ảnh, điểm và lí do của máy ở từng ý, bấm điểm khác nếu muốn sửa. Ý nền vàng là máy không chắc, bạn phải tự cho điểm. Bấm Chốt điểm thì điểm tự luận mới cộng với trắc nghiệm thành điểm tổng.
+Không dùng máy chấm: gõ thang điểm ở thẻ Đáp án rồi chấm trên ảnh, hoặc chấm trên giấy và bấm Nhập điểm.
+
+Về dữ liệu: ảnh trang tự luận được gửi tới Google khi bạn bấm Máy chấm. App không gửi tên, SBD, lớp. Theo điều khoản Gemini API, với khoá miễn phí người của Google có thể đọc nội dung gửi lên và Google yêu cầu không gửi thông tin cá nhân; với khoá trả phí Google không dùng nội dung để cải tiến sản phẩm. Chấm bài thật nên dùng khoá trả phí và được nhà trường đồng ý. Khoá miễn phí có ít lượt mỗi ngày (xem ở aistudio.google.com/rate-limit), mỗi bài tốn một lượt; hết lượt thì mai chạy tiếp.
+
+E. Lưu kết quả vào hệ thống (Google Sheets của trường, cài 1 lần khoảng 5 phút)
+App luôn tự lưu trên điện thoại. Phần này để điểm của mọi giáo viên dồn về một bảng tính chung.
+1. Tạo một Google Sheets mới bằng tài khoản của trường, đặt chế độ Hạn chế (không chia sẻ công khai).
+2. Tiện ích mở rộng > Apps Script. Xoá mã có sẵn, dán toàn bộ tệp Luu_he_thong.gs, bấm Lưu.
+3. Quay lại bảng tính, tải lại trang. Menu Chấm phiếu > Tạo mã kết nối, cho phép khi Google hỏi. Chép lại mã.
+4. Ở trang Apps Script: Triển khai > Tùy chọn triển khai mới > bánh răng > Ứng dụng web. Thực thi bằng: Tôi. Người có quyền truy cập: Bất kỳ ai. Bấm Triển khai, chép địa chỉ kết thúc bằng /exec.
+5. Trong app: mở đề đã có bài chấm > Lưu vào hệ thống > Kết nối, dán địa chỉ và mã. Mỗi điện thoại làm một lần.
+"Bất kỳ ai" chỉ là để app gửi được điểm: không có mã thì không ghi được, và địa chỉ này không cho xem điểm. Chỉ đưa mã cho người chấm. Lộ mã thì tạo mã mới. Tài khoản trường không có lựa chọn "Bất kỳ ai" thì nhờ quản trị Workspace mở hoặc dùng cách Xuất Excel.
+Sửa điểm trong app thì dòng cũ trong bảng được cập nhật, không thêm dòng trùng. Bài chưa xem lại hoặc chưa chốt tự luận thì cột Tổng điểm để trống. Đừng sửa cột Mã bài.
+
+F. Xuất bảng điểm: bấm Xuất Excel, chọn Theo phòng thi, Theo lớp hoặc Tất cả. Dòng tô vàng là chưa phải điểm chính thức. Sao lưu sau mỗi buổi chấm (tệp sao lưu không có ảnh).
+
+G. Cập nhật app: tải các tệp mới lên đúng kho cũ, chờ vài phút, mở app hai lần để nhận bản mới. Dữ liệu chấm vẫn còn.
